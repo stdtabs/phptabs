@@ -82,6 +82,21 @@ final class MidiReader extends MidiReaderBase
     private $settings;
 
     /**
+     * @var Tablature|null
+     */
+    private $tablature;
+
+    /**
+     * @var MidiSequence
+     */
+    private $sequence;
+
+    /**
+     * @var ChannelRouter
+     */
+    private $channelRouter;
+
+    /**
      * @param \PhpTabs\Component\InputStream $file An input file to read
      */
     public function __construct(InputStream $file)
@@ -92,7 +107,7 @@ final class MidiReader extends MidiReaderBase
 
         $this->setTablature($song);
 
-        $this->settings = (new MidiSettings())->getDefaults();
+        $this->settings = MidiSettings::getDefaults();
         $this->sequence = $this->getSequence();
         $this->initFields($this->sequence);
 

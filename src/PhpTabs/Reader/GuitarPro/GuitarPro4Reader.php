@@ -42,11 +42,6 @@ final class GuitarPro4Reader extends GuitarProReaderBase
     protected $tripletFeel;
 
     /**
-     * @var int
-     */
-    protected $keySignature;
-
-    /**
      * @var \PhpTabs\Component\Tablature
      */
     protected $tablature;
@@ -185,7 +180,7 @@ final class GuitarPro4Reader extends GuitarProReaderBase
     /**
      * Loop on tracks to read
      *
-     * @param array<PhpTabs\Music\Channel> $channels
+     * @param array<\PhpTabs\Music\Channel> $channels
      */
     private function readTracks(Song $song, int $count, array $channels, Lyric $lyric, int $lyricTrack): void
     {

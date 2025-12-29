@@ -32,11 +32,6 @@ final class GuitarPro5Reader extends GuitarProReaderBase
     ];
 
     /**
-     * @var int
-     */
-    protected $keySignature;
-
-    /**
      * @var \PhpTabs\Component\Tablature
      */
     protected $tablature;

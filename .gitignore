@@ -1,4 +1,4 @@
 /vendor
-/cache
+/.phpunit.cache
 /build
-
+composer.lock

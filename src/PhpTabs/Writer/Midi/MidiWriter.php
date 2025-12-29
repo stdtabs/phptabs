@@ -55,7 +55,7 @@ final class MidiWriter extends MidiWriterBase
         $channelRouter = new ChannelRouter();
         $channelRouterConfigurator = new ChannelRouterConfigurator($channelRouter);
         $channelRouterConfigurator->configureRouter($song->getChannels());
-        $settings = (new MidiSettings())->getDefaults();
+        $settings = MidiSettings::getDefaults();
 
         $midiSequenceParser = new MidiSequenceParser(
             $song,

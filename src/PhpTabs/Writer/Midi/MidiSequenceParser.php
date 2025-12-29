@@ -212,7 +212,6 @@ final class MidiSequenceParser
             $stroke[] = 0;
         }
 
-        $track->getStrings();
         $previous = null;
 
         $countBeats = $measure->countBeats();
