@@ -38,11 +38,6 @@ final class GuitarPro3Reader extends GuitarProReaderBase
     protected $tripletFeel;
 
     /**
-     * @var int
-     */
-    protected $keySignature;
-
-    /**
      * @param \PhpTabs\Component\InputStream $file An input file to read
      */
     public function __construct(InputStream $file)
@@ -135,7 +130,7 @@ final class GuitarPro3Reader extends GuitarProReaderBase
     /**
      * Loops on tracks to read
      *
-     * @param array<PhpTabs\Music\Channel> $channels
+     * @param array<\PhpTabs\Music\Channel> $channels
      */
     private function readTracks(Song $song, int $count, array $channels): void
     {

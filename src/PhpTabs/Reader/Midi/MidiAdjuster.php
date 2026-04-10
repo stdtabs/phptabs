@@ -215,7 +215,7 @@ final class MidiAdjuster
     }
 
     /**
-     * @param array<TabString> $strings
+     * @param array<\PhpTabs\Music\TabString> $strings
      */
     private function getStringForValue(array $strings, int $value): int
     {

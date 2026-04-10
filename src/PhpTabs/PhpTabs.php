@@ -85,9 +85,10 @@ final class PhpTabs
     public function fromArray(array $data): self
     {
         $importer = new Importer($data);
+        $tabulature = new Tablature();
+        $tabulature->setSong($importer->getSong());
 
-        $this->setTablature(new Tablature())
-             ->setSong($importer->getSong());
+        $this->setTablature($tabulature);
 
         return $this;
     }

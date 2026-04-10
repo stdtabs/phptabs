@@ -47,11 +47,11 @@ final class AsciiBase
     public function drawNote(string $fret): void
     {
         $this->movePoint(
-            $this->getPosX() + mb_strlen(strval($fret)),
+            $this->getPosX() + mb_strlen($fret),
             $this->getPosY()
         );
 
-        $this->append(strval($fret));
+        $this->append($fret);
     }
 
     /**
@@ -205,7 +205,7 @@ final class AsciiBase
 
         for ($line = 0; $line <= $maxLines; $line++) {
             for ($col = 0; $col <= $maxCols; $col++) {
-                if (isset($this->content[$line], $this->content[$line][$col])) {
+                if (isset($this->content[$line][$col])) {
                     $content .= $this->content[$line][$col];
                 }
             }

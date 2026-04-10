@@ -41,6 +41,11 @@ abstract class GuitarProReaderBase implements GuitarProReaderInterface
     private $file;
 
     /**
+     * @var int
+     */
+    protected $keySignature;
+
+    /**
      * @param \PhpTabs\Component\InputStream $file An input file to read
      */
     public function __construct(InputStream $file)

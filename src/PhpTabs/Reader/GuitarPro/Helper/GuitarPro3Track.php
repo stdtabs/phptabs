@@ -22,7 +22,7 @@ final class GuitarPro3Track extends AbstractReader
     /**
      * Reads track informations
      *
-     * @param array<PhpTabs\Music\Channel> $channels
+     * @param array<\PhpTabs\Music\Channel> $channels
      */
     public function readTrack(Song $song, array $channels = []): Track
     {

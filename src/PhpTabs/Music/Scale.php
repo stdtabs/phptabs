@@ -40,7 +40,7 @@ final class Scale
         $this->notes[$note] = $on;
     }
 
-    public function getNote(int $note): int
+    public function getNote(int $note): bool
     {
         return $this->notes[($note + 12 - $this->key) % 12];
     }

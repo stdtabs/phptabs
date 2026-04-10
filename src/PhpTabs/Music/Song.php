@@ -20,7 +20,7 @@ final class Song extends SongBase
     /**
      * Get the list of instruments
      *
-     * @return array<key,array<int,string>>
+     * @return array<int, array{id: int, name: string}>
      */
     public function getInstruments(): array
     {
@@ -52,7 +52,7 @@ final class Song extends SongBase
     /**
      * Gets an instrument by channelId
      *
-     * @return array<int,array<int,string>>
+     * @return array{id: int, name: string}|null
      */
     public function getInstrument(int $index): ?array
     {
